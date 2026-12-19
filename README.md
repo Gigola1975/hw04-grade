@@ -20,6 +20,7 @@ It also checks whether the student passed or not.
 | 0 | F | F, not passed, You need to try again. |
 | 50 | F | F, not passed, You need to try again. |
 | 51 | D | D, passed, You passed! |
+| 55 | C | C, passed, Good job! |
 | 91 | A | A, passed, Excellent work! |
 | 100 | A | A, passed, Excellent work! |
 
